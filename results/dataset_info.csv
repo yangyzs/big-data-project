@@ -1,0 +1,4 @@
+Dataset,Left,Right,All pairs,Candidate pairs,Candidate recall,Stage-1 accepted,Stage-1 precision
+BasketballTeam,928,166,154048,830,0.8373,31,0.9032
+Country,2791,291,812181,1455,0.8763,82,0.9512
+Device,6933,658,4561914,3290,0.8283,326,0.8773
