@@ -1,0 +1,6 @@
+,Share asked,LLM_calls,Precision,Recall,F1,Total_seconds
+Embedding Only,0.0,0,0.6944,0.7056,0.699,33.0543
+Always Ask LLM,1.0,17879,0.7178,0.6057,0.6507,1627.7537
+String Similarity Routing (Best Ratio),0.2,3575,0.7137,0.6917,0.7014,363.1727
+Embedding Similarity Routing (Best Ratio),0.2,3575,0.7223,0.6925,0.706,355.6481
+Agreement-based Routing,0.4467,7986,0.7489,0.6881,0.7142,746.1773

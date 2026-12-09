@@ -1,0 +1,14 @@
+python 3.13.16
+torch==2.14.1+cu130
+transformers==5.24.1
+sentence_transformers==5.7.0
+rapidfuzz==3.14.7
+pandas==2.2.3
+numpy==2.4.6
+embedding model: sentence-transformers/all-MiniLM-L6-v2
+llm model: Qwen/Qwen2.5-1.5B-Instruct
+llm revision: 989aa7980e4cf806f80c7fef2b1adb7bc71aa306
+benchmark commit: 2e638b2dd17da41abf5ed71575cea94b1d175ccd
+TOP_K = 5
+GPU: Tesla T4; CPU cores: 2
+LLM time in main_results.csv = inference time recorded with each answer in llm_cache.csv

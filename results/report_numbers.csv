@@ -1,0 +1,39 @@
+Section,Item,Value
+5.1,Number of datasets,50
+5.1,Total left-hand values,164729
+5.1,Total right-hand values,17879
+5.1,Ground-truth matches,17554
+5.1,All possible pairs,72293167
+4 / 7.1,k=5: Share of ground-truth matches missing from candidates,21.3%
+6.1,Best routing ratios (string / embedding),20% / 20%
+6.1,Number of datasets improved over Embedding Only,37
+6.1,Number of datasets degraded relative to Embedding Only,13
+6.1,ask_all: LLM share of total runtime,98.0%
+6.1,route_agree: LLM share of total runtime,95.3%
+6.2,Right values with disagreement,7986
+6.2,Disagreement: Direct correct / incorrect,"3,379 / 4,607"
+6.2,Disagreement: LLM correct / incorrect / rejected,"3,161 / 2,897 / 1,928"
+6.2,Change in correct matches after LLM,-218
+6.2,Change in incorrect matches after LLM,-1710
+6.2,Disagreement: Gold match absent from candidates,41.4%
+6.2,Agreement: Gold match absent from candidates,7.7%
+6.2,Incorrect embedding top-1 among LLM rejections,81.4%
+6.2,F1 without rejection,0.7034
+6.2,F1 improvement over Embedding Only: rejection / candidate reselection,0.0108 / 0.0044
+6.2,Right-hand values with agreement,9893
+6.2,Agreement group: direct matching accuracy,87.7%
+6.2,Agreement group: net reduction in correct matches after LLM inference,1320
+6.2,  Correct matches lost due to LLM rejection,803
+6.2,  Correct matches replaced with incorrect LLM predictions,717
+6.2,  Incorrect matches corrected by the LLM,200
+7.1,Incorrect matches among directly accepted predictions,"1,212 / 9,893 (12.3%)"
+7.1,Incorrect matches among LLM predictions,"2,897 / 6,058 (precision 0.522)"
+7.1,Total incorrect matches,4109
+7.2,Number of datasets below Embedding Only,13
+7.2,Datasets with an F1 decrease greater than 0.05,"Election, NationalFootballLeagueSeason, FootballMatch, NCAATeamSeason"
+7.2,Election: right-hand values with disagreement,387
+7.2,Election: correct top-1 embedding predictions,311
+7.2,Election: correct LLM predictions,115
+7.2,Election: correct embedding matches lost after LLM inference (rejected / replaced incorrectly),210 (107 / 103)
+7.3,String matching and candidate selection (seconds),5.3
+7.3,Embedding encoding (seconds),29.6
